@@ -1,5 +1,5 @@
-const RELEASES_URL = "https://github.com/theashpandey/Tazly-ui/releases/latest";
-const RELEASE_API = "https://api.github.com/repos/theashpandey/Tazly-ui/releases/latest";
+const RELEASES_URL = "https://github.com/tazlyapp/tazlyapp.github.io/releases/latest";
+const RELEASE_API = "https://api.github.com/repos/tazlyapp/tazlyapp.github.io/releases/latest";
 
 document.getElementById("year").textContent = new Date().getFullYear();
 
